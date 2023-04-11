@@ -42,8 +42,50 @@ This is useful when you run something that you know will fill the terminal with 
 
 # Using grep and regex
 
+grep is a program designed for finding matching patterns. 
+
+A common use case would be `grep -i Error /var/log/messages`
+
+It can be part of a pipe like in `find . -name *.txt | grep <your pattern>`
+
+## Common grep Flags
+
+`-i` (makes search case insensitive)
+
+`-r` (search recursively)
+
+`-v` (excludes given pattern)
+
+`-w` (matches on word instead of pattern)
+
+
+## Common Regular Expressions
+
+`^` (Match expression at the start of a line)
+
+`$` (Match expression at the end of a line)
+
+`\` (Turn off special meaning of the next character, such as `\^`)
+
+`[ ]` (Match any one of the enclosed characters, as in `[a,e,i,o,u]` and use hyphen for range)
+
+`[^ ]` (Match any one character except those enclosed in `[ ]`)
+
+`.` (Match a single character of any value, except end of line)
+
+`*` (Match zero or more of the preceding character or expression
+
+`\{x,y\}` (Match x to y occurrences of the preceding)
+
+
 
 # Accessing Remote Systems with SSH
+
+## Common SSH Flags
+
+`-i filename` (if you don't want to use the default private key, you can specify which key you want)
+
+`-F filename` (Used for specifying what configuration file to use. The default is `~/.ssh/config`
 
 
 # Logging in and Switching Users
