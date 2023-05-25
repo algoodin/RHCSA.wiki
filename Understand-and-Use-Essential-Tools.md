@@ -120,7 +120,37 @@ To archive something, use `tar cvf <name of archive>.tar <the thing you want to 
 
 To extract something, use `tar xcf <name of archive>.tar`
 
+Two main compression commands, `gzip` (.gz) and `bzip2` (.bz2) (do same thing but diff algorithms)
 
+`-d` will decompress a file
+
+To decide which one to use, consider how small you want the file to be compressed versus how long it is going to take to compress it
+
+bzip2 provides higher compression ratio but takes more time to compress than gzip
+
+Both compression tools will first analyze the file to see what it can compress before compressing it -- so they could vary in time
+
+To see the size of your files, use `ls -lh`
+
+### Compress an archive
+
+`tar cfvz <name of archive>.tar.gz <target>`
+or
+`tar cfvj <name of archive>.tar.bz2 <target>`
+
+### Extract an archive
+
+`tar xfvz <name of archive>.tar.gz <target>`
+or
+`tar xfvj <name of archive>.tar.gz <target>`
+
+### Other archival/compression format
+
+Zip is used for files that need to be managed on both Windows & Linux
+
+`zip -r <archivename> <target>`
+
+`unzip <archivename>
 
 # Creating and Manipulating Files
 
