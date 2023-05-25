@@ -154,6 +154,7 @@ Zip is used for files that need to be managed on both Windows & Linux
 
 # Creating and Manipulating Files
 
+This section needs to be reviewed several times and mastered
 
 # Linking Files
 
