@@ -110,6 +110,17 @@ Use `su -c` to run a single command as a substitute user. Example: `su -c "fdisk
 
 # Compressing and Decompressing Files
 
+Compression = Encoding information in fewer bits than the original information
+
+Archive = A file that is a collection of a number of files/directories that can be sorted easier than its components
+
+Use archives when transferring sets of files or backing things up
+
+To archive something, use `tar cvf <name of archive>.tar <the thing you want to archive>`
+
+To extract something, use `tar xcf <name of archive>.tar`
+
+
 
 # Creating and Manipulating Files
 
