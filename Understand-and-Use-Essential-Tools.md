@@ -91,6 +91,20 @@ It can be part of a pipe like in `find . -name *.txt | grep <your pattern>`
 # Logging in and Switching Users
 
 
+
+When you use `su` (substitute command) you can either enter into an interactive shell or login shell
+
+su without any arguments gives you an interactive shell. The configuration for this is found in `.bashrc`
+
+`.bashrc` is processed every time you open a new shell
+
+`.bash_profile` only gets processed for login shells
+
+To assume the environment of the user we are switching to, use `su - <username>`
+
+When you use `su - <username>` then `.bashrc` and `.bash_profile` are processed giving you both an interactive & login shell
+
+
 # Compressing and Decompressing Files
 
 
