@@ -106,6 +106,7 @@ When you use `su - <username>` then `.bashrc` and `.bash_profile` are processed 
 
 `.bash_history` allows you to run the history command and see your command history
 
+Use `su -c` to run a single command as a substitute user. Example: `su -c "fdisk -l"`
 
 # Compressing and Decompressing Files
 
